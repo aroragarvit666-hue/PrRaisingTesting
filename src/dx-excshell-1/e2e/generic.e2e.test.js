@@ -1,5 +1,6 @@
 /* 
 * <license header>
+* Conflicting File
 */
 
 const { Config } = require('@adobe/aio-sdk').Core
